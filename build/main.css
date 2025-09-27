@@ -1,0 +1,21 @@
+body {
+  background-color: blue;
+}
+
+header {
+  background-color: blue;
+}
+header h1 {
+  color: #111;
+}
+
+button {
+  padding: 16px;
+  background-color: #111;
+  color: blue;
+}
+button:hover {
+  background-color: yellow;
+}
+
+/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,23 @@
+$corPrincipal: blue;
+$corDoTexto: #111;
+
+body{
+    background-color: $corPrincipal;
+}
+
+header{
+    background-color: $corPrincipal;
+    h1{
+        color: $corDoTexto;
+    }
+}
+
+button{
+    padding: 16px;
+    background-color: $corDoTexto;
+    color: $corPrincipal;
+
+    &:hover{
+        background-color: yellow;
+    }
+}
